@@ -1,0 +1,294 @@
+{
+  "livros": [
+    {
+      "id": "a3f2e9d1-6b7c-4f8a-9d12-1c3b5e7f9a01",
+      "titulo": "Dom Casmurro",
+      "autor": "Machado de Assis",
+      "genero": "Romance",
+      "quantidade": 5,
+      "qtdEmprestados": 1
+    },
+    {
+      "id": "b4c1d8e2-7a6f-4b9c-8e23-2d4c6f8a0b12",
+      "titulo": "O Alquimista",
+      "autor": "Paulo Coelho",
+      "genero": "Ficção",
+      "quantidade": 4,
+      "qtdEmprestados": 0
+    },
+    {
+      "id": "c5d2e7f3-8b5a-4c0d-9f34-3e5d7a9b1c23",
+      "titulo": "Capitães da Areia",
+      "autor": "Jorge Amado",
+      "genero": "Romance",
+      "quantidade": 6,
+      "qtdEmprestados": 0
+    },
+    {
+      "id": "d6e3f6a4-9c4b-4d1e-af45-4f6e8b0c2d34",
+      "titulo": "A Hora da Estrela",
+      "autor": "Clarice Lispector",
+      "genero": "Drama",
+      "quantidade": 3,
+      "qtdEmprestados": 1
+    },
+    {
+      "id": "e7f4a5b5-ad3c-4e2f-b056-5a7f9c1d3e45",
+      "titulo": "Vidas Secas",
+      "autor": "Graciliano Ramos",
+      "genero": "Regionalismo",
+      "quantidade": 5,
+      "qtdEmprestados": 1
+    },
+    {
+      "id": "f8a5b4c6-be2d-4f30-c167-6b8a0d2e4f56",
+      "titulo": "Memórias Póstumas de Brás Cubas",
+      "autor": "Machado de Assis",
+      "genero": "Romance",
+      "quantidade": 4,
+      "qtdEmprestados": 0
+    },
+    {
+      "id": "09b6c3d7-cf1e-4031-d278-7c9b1e3f5a67",
+      "titulo": "O Cortiço",
+      "autor": "Aluísio Azevedo",
+      "genero": "Naturalismo",
+      "quantidade": 4,
+      "qtdEmprestados": 0
+    },
+    {
+      "id": "1ac7d2e8-d01f-4132-e389-8dac2f4a6b78",
+      "titulo": "Iracema",
+      "autor": "José de Alencar",
+      "genero": "Romance",
+      "quantidade": 3,
+      "qtdEmprestados": 0
+    },
+    {
+      "id": "2bd8e1f9-e120-4233-f49a-9ebd3a5b7c89",
+      "titulo": "Grande Sertão: Veredas",
+      "autor": "João Guimarães Rosa",
+      "genero": "Romance",
+      "quantidade": 2,
+      "qtdEmprestados": 1
+    },
+    {
+      "id": "3ce9f0a1-f231-4334-a5ab-afce4b6c8d90",
+      "titulo": "Ensaio sobre a Cegueira",
+      "autor": "José Saramago",
+      "genero": "Ficção",
+      "quantidade": 5,
+      "qtdEmprestados": 0
+    }
+  ],
+  "emprestimos": [
+    {
+      "id": "08f9307c-fb0f-490b-a617-69f076ab31c7",
+      "usuarioId": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "livrosIds": [
+        "a3f2e9d1-6b7c-4f8a-9d12-1c3b5e7f9a01"
+      ],
+      "status": "concluído"
+    },
+    {
+      "id": "112da8da-2bfb-49c6-b20e-72f5ddd7bcc1",
+      "usuarioId": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "livrosIds": [
+        "a3f2e9d1-6b7c-4f8a-9d12-1c3b5e7f9a01"
+      ],
+      "status": "concluído"
+    },
+    {
+      "id": "3616ad61-cf4d-4fc8-8abd-657ae2e6b32f",
+      "usuarioId": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "livrosIds": [
+        "a3f2e9d1-6b7c-4f8a-9d12-1c3b5e7f9a01"
+      ],
+      "status": "concluído"
+    },
+    {
+      "id": "8b219306-5283-4b37-901c-e0d0cb417324",
+      "usuarioId": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "livrosIds": [
+        "a3f2e9d1-6b7c-4f8a-9d12-1c3b5e7f9a01"
+      ],
+      "status": "concluído"
+    },
+    {
+      "id": "c79bda86-97d7-40d9-8317-893e34e6d7c5",
+      "usuarioId": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "livrosIds": [
+        "a3f2e9d1-6b7c-4f8a-9d12-1c3b5e7f9a01"
+      ],
+      "status": "concluído"
+    },
+    {
+      "id": "26e345a3-298e-411f-865f-1ca74443a2c0",
+      "usuarioId": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "livrosIds": [
+        "b4c1d8e2-7a6f-4b9c-8e23-2d4c6f8a0b12"
+      ],
+      "status": "concluído"
+    },
+    {
+      "id": "ef37a7a8-d81a-490c-8c8c-9df89752fa9f",
+      "usuarioId": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "livrosIds": [
+        "b4c1d8e2-7a6f-4b9c-8e23-2d4c6f8a0b12"
+      ],
+      "status": "concluído"
+    },
+    {
+      "id": "beb74692-db73-4695-ae59-9628f2f9fa0b",
+      "usuarioId": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "livrosIds": [
+        "b4c1d8e2-7a6f-4b9c-8e23-2d4c6f8a0b12"
+      ],
+      "status": "concluído"
+    },
+    {
+      "id": "dc974c84-c819-42f8-aa6e-32359d8fe484",
+      "usuarioId": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "livrosIds": [
+        "c5d2e7f3-8b5a-4c0d-9f34-3e5d7a9b1c23"
+      ],
+      "status": "concluído"
+    },
+    {
+      "id": "47e539b2-9ed8-43a5-9d3b-3d199f7469dd",
+      "usuarioId": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "livrosIds": [
+        "09b6c3d7-cf1e-4031-d278-7c9b1e3f5a67"
+      ],
+      "status": "concluído"
+    },
+    {
+      "id": "d9dbc30f-006c-4216-a2c9-b1a27e6bbf61",
+      "usuarioId": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "livrosIds": [
+        "f8a5b4c6-be2d-4f30-c167-6b8a0d2e4f56"
+      ],
+      "status": "concluído"
+    },
+    {
+      "id": "13db345c-deb7-4fb7-bc30-5edda78a3947",
+      "usuarioId": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "livrosIds": [
+        "f8a5b4c6-be2d-4f30-c167-6b8a0d2e4f56"
+      ],
+      "status": "concluído"
+    },
+    {
+      "id": "14e041b6-a49c-4d70-8fd3-02a364008c73",
+      "usuarioId": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "livrosIds": [
+        "f8a5b4c6-be2d-4f30-c167-6b8a0d2e4f56"
+      ],
+      "status": "concluído"
+    },
+    {
+      "id": "b4d946db-df30-4de9-aa85-25374fa27188",
+      "usuarioId": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "livrosIds": [
+        "f8a5b4c6-be2d-4f30-c167-6b8a0d2e4f56"
+      ],
+      "status": "concluído"
+    },
+    {
+      "id": "2d04d3fc-77ff-40c2-a067-f394b9b4cd4a",
+      "usuarioId": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "livrosIds": [
+        "d6e3f6a4-9c4b-4d1e-af45-4f6e8b0c2d34"
+      ],
+      "status": "concluído"
+    },
+    {
+      "id": "e309a73a-6b34-423f-b6cd-fcbd557ce341",
+      "usuarioId": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "livrosIds": [
+        "d6e3f6a4-9c4b-4d1e-af45-4f6e8b0c2d34"
+      ],
+      "status": "concluído"
+    },
+    {
+      "id": "778ab1ce-50ba-4a71-b7ae-9d0822744db0",
+      "usuarioId": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "livrosIds": [
+        "d6e3f6a4-9c4b-4d1e-af45-4f6e8b0c2d34"
+      ],
+      "status": "concluído"
+    },
+    {
+      "id": "6c2b40b3-8519-4a88-979f-2191dab6be36",
+      "usuarioId": "b4c1d8e2-7a6f-4b9c-8e23-2ddd6f8a0b12",
+      "livrosIds": [
+        "3ce9f0a1-f231-4334-a5ab-afce4b6c8d90"
+      ],
+      "status": "concluído"
+    },
+    {
+      "id": "50aed153-5a7b-49df-8f64-735d9d6ce27b",
+      "usuarioId": "d6e3f6a4-9c4b-4d1e-af45-4fdddb0c2d34",
+      "livrosIds": [
+        "a3f2e9d1-6b7c-4f8a-9d12-1c3b5e7f9a01"
+      ],
+      "status": "ativo"
+    },
+    {
+      "id": "92269dbf-8004-402f-b4bf-b3c8c060f193",
+      "usuarioId": "b4c1d8e2-7a6f-4b9c-8e23-2ddd6f8a0b12",
+      "livrosIds": [
+        "d6e3f6a4-9c4b-4d1e-af45-4f6e8b0c2d34"
+      ],
+      "status": "ativo"
+    },
+    {
+      "id": "503dc9b0-b331-45f1-a965-6cf336b0471e",
+      "usuarioId": "e7f4a5b5-ad3c-4e2f-b056-5adddc1d3e45",
+      "livrosIds": [
+        "2bd8e1f9-e120-4233-f49a-9ebd3a5b7c89"
+      ],
+      "status": "ativo"
+    },
+    {
+      "id": "3ce71685-fcae-4c0b-a157-cafe361b2846",
+      "usuarioId": "c5d2e7f3-8b5a-4c0d-9f34-3ddd7a9b1c23",
+      "livrosIds": [
+        "e7f4a5b5-ad3c-4e2f-b056-5a7f9c1d3e45"
+      ],
+      "status": "ativo"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "a3f2e9d1-6b7c-4f8a-9d12-1ddd5e7f9a01",
+      "nome": "Ana Souza",
+      "email": "ana.souza@exemplo.com",
+      "telefone": "(11) 98888-1001"
+    },
+    {
+      "id": "b4c1d8e2-7a6f-4b9c-8e23-2ddd6f8a0b12",
+      "nome": "Bruno Lima",
+      "email": "bruno.lima@exemplo.com",
+      "telefone": "(21) 97777-2002"
+    },
+    {
+      "id": "c5d2e7f3-8b5a-4c0d-9f34-3ddd7a9b1c23",
+      "nome": "Carla Mendes",
+      "email": "carla.mendes@exemplo.com",
+      "telefone": "(31) 96666-3003"
+    },
+    {
+      "id": "d6e3f6a4-9c4b-4d1e-af45-4fdddb0c2d34",
+      "nome": "Diego Rocha",
+      "email": "diego.rocha@exemplo.com",
+      "telefone": "(41) 95555-4004"
+    },
+    {
+      "id": "e7f4a5b5-ad3c-4e2f-b056-5adddc1d3e45",
+      "nome": "Eduarda Alves",
+      "email": "eduarda.alves@exemplo.com",
+      "telefone": "(51) 94444-5005"
+    }
+  ]
+}
